@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>URL Parameter Extractor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Nav -->
+  <nav class="top-nav-dark">
+    <div class="nav-content">
+      <div class="logo"></div>
+      <div class="nav-links">
+        <a href="#">URL Parameter Extractor</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero-band-dark">
+    <h1 class="hero-display hero-title">EXTRACT PARAMS</h1>
+    <p class="hero-subtitle body-md">Instantly parse URL query strings into tabular data</p>
+  </header>
+
+  <main class="container">
+    <div class="surface-card-dark">
+      <h2 class="title-md" style="color: var(--on-dark); margin-top: 0; margin-bottom: var(--spacing-md);">Enter URL</h2>
+      <textarea id="urlInput" class="search-input-on-dark" placeholder="https://example.com/page?id=123&utm_source=twitter&campaign=spring_sale"></textarea>
+      <button id="extractBtn" class="button-primary">Extract Parameters</button>
+    </div>
+
+    <div class="markets-table-card" id="resultContainer" style="display: none;">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--spacing-lg);">
+        <h2 class="title-lg" style="color: var(--on-dark); margin: 0;">Extracted Data</h2>
+        <span id="paramCount" class="stat-callout">0</span>
+      </div>
+      
+      <div class="markets-header">
+        <div class="col-key">Parameter Key</div>
+        <div class="col-value">Value</div>
+      </div>
+      <div id="resultTable"></div>
+    </div>
+
+    <div class="surface-card-dark empty-state" id="emptyState">
+      <p class="body-md" id="emptyMessage">No parameters to display. Enter a URL above and click extract.</p>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-light">
+    <div class="footer-content">
+      © 2026 yumis2003-ops
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
